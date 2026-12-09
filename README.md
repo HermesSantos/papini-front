@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="papini_logo.png" alt="Papini logo" width="200" />
+</p>
+
 # Children's Meal Planner — Frontend
 
 Web application designed to help parents and caregivers organize their children's meals in a practical and personalized way.
