@@ -1,75 +1,23 @@
-# Nuxt Minimal Starter
+# Children's Meal Planner — Frontend
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Web application designed to help parents and caregivers organize their children's meals in a practical and personalized way.
 
-## Setup
+The project aims to reduce the time spent deciding what to cook, make meal planning easier, and encourage dietary variety in the family routine.
 
-Make sure to install dependencies:
+## Planned features
 
-```bash
-# npm
-npm install
+- Child profiles with food preferences and dietary restrictions
+- Daily, weekly, and monthly meal planning
+- Quick meal suggestions using ingredients already available at home, without needing a grocery run
+- Recipe lookup with ingredients and preparation steps
+- Substitution of planned meals
+- Shopping list generation
+- Favorite recipes and food acceptance tracking
 
-# pnpm
-pnpm install
+## About this repository
 
-# yarn
-yarn install
+This repository contains the web application responsible for the parent and caregiver experience, built with Nuxt.
 
-# bun
-bun install
-```
+## Status
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Work in progress.
